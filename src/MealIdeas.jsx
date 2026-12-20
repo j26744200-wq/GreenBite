@@ -12908,7 +12908,7 @@ function MealIdeas() {
 
   return (
     <section className="meal-ideas">
-];
+
       {/* Heading */}
       <div className="meal-ideas-heading">
         <span className="meal-ideas-icon">🍽️</span>
